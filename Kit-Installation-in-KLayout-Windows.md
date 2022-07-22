@@ -5,7 +5,7 @@ Welcome to the sky130_klayout_pdk wiki!
 - If a different local Git path was selected other than KLayout's, then KLayout will have to look for techfile elsewhere. After installing KLayout, Edit **system environment variables** to point to sky130 folder under Git.
 ![image](https://user-images.githubusercontent.com/109545544/180517495-73aa4f15-0731-4423-9e02-6c31488713a2.png)
 
-- Start KLayout, click on File->New Layout to open an empty layout view. A new technology package (sky130) have been detected by KLayout and can be selected from "Select Technology Button" in the Toolbar
+- Start KLayout, click on File->New Layout to open an empty layout view. A new technology package (sky130) have been detected by KLayout and can be selected from "Select Technology" Button in the Toolbar
 ![image](https://user-images.githubusercontent.com/109545544/180518607-629b0fa2-cd19-4e91-b444-52b55c5f1d50.png)
 
 - sky130 Layermap file and path to Design Package are not yet set. To set them, click on Tools->Manage Technology from Toolbar. Technology Manager window popsup and paths to .lyp file, DesignPackage, DRC, and LVS runset files can then be defined. By default, the paths are generically defined as $(app_data) concatenated by sky130 path extension. Under General tab, define Base PATH as path to folders pymacros/ruby which include .py/rb Pcell files. Layer Properties file should exactly point to sky130.lyp file location.
