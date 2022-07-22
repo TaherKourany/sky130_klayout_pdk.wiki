@@ -14,4 +14,8 @@ Welcome to the sky130_klayout_pdk wiki!
 - DRC and LVS runsets path are then automatically set to $(BASE_PATH)/drc and $(BASE_PATH)/lvs, respectively.
 - Connectivity and Z Stack setups are automatically imported and appended to sky130.lyt file.
 - Apply changes to .lyt file and click once more on SKY130 icon from the ToolBar to load .lyp file and path to PDK library.
+- To instantiate pcells, click on "Instance" icon from Toolbar, and select "Skywaters 130nm Pcells" PDK library
+![image](https://user-images.githubusercontent.com/109545544/180565198-3efb26f3-0a6a-4bf5-8c69-5d6cad62981e.png)
 
+- Navigate through Pcells list by clicking on "Cell" search icon
+![image](https://user-images.githubusercontent.com/109545544/180566161-6255a0d6-a1b8-4cd6-8c26-0468c9895103.png)
