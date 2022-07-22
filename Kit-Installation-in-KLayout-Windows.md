@@ -13,5 +13,5 @@ Welcome to the sky130_klayout_pdk wiki!
 
 - DRC and LVS runsets path are then automatically set to $(BASE_PATH)/drc and $(BASE_PATH)/lvs, respectively.
 - Connectivity and Z Stack setups are automatically imported and appended to sky130.lyt file.
-- Apply Changes to .lyt file and click once more on SKY130 icon from the ToolBar to load .lyp file and path to PDK library.
+- Apply changes to .lyt file and click once more on SKY130 icon from the ToolBar to load .lyp file and path to PDK library.
 
