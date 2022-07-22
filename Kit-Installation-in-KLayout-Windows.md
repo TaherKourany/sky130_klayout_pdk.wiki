@@ -1,7 +1,7 @@
 Welcome to the sky130_klayout_pdk wiki!
 
 - **FORK** sky130_klayout_pdk repository by clicking the fork button in the upper right hand corner of a repo page.
-- **Download** Git Desktop tool and **CLONE** your repo into you local Git Folder. the path to Git can be KLayout installation path or other. by default, the tech file is setup so that $(app_data) path is pointing to KLayout installation path. However, you can go ahead and another Git path of your preference, and sky130 techfile can customized. The way of doing it is explained below.  
+- **Download** Git Desktop tool and **CLONE** your repo into you local Git Folder. the path to Git can be KLayout installation path or other. by default, the tech file is setup so that $(app_data) path is pointing to KLayout installation path. However, you can go ahead and specify another Git path of your preference, and sky130 techfile can customized. The way of doing it is explained below.  
 - If a different local Git path was selected other than KLayout's, then KLayout will have to look for techfile elsewhere. After installing KLayout, Edit **system environment variables** to point to sky130 folder under Git.
 ![image](https://user-images.githubusercontent.com/109545544/180517495-73aa4f15-0731-4423-9e02-6c31488713a2.png)
 
